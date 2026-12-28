@@ -1,6 +1,6 @@
 # shuidianguanli
 
-团队协作私有仓库。
+团队协作仓库（公开仓库，任何人均可查看和克隆）。
 
 - 仓库地址：https://github.com/ruihao-yang/shuidianguanli
 - 默认分支：`master`
